@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warkop Modern</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">☕ Warkop Modern</div>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1 class="hero-title">Selamat Datang di Warkop Modern</h1>
+        <p class="hero-sub">Tempat nongkrong santai, kopi nikmat, dan makanan lezat</p>
+        <div class="hero-anim">
+            <span>☕</span>
+            <span>🍞</span>
+            <span>🍜</span>
+            <span>🥤</span>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Menu Kami</h2>
+        <div class="menu-grid">
+            <!-- Makanan -->
+            <div class="menu-item">
+                <h3>Nasi Goreng</h3>
+                <p>Rp 18.000</p>
+                <button onclick="pesan('Nasi Goreng')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Mie Goreng</h3>
+                <p>Rp 15.000</p>
+                <button onclick="pesan('Mie Goreng')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Indomie Telur Kornet</h3>
+                <p>Rp 20.000</p>
+                <button onclick="pesan('Indomie Telur Kornet')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Roti Bakar Coklat Keju</h3>
+                <p>Rp 12.000</p>
+                <button onclick="pesan('Roti Bakar Coklat Keju')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Pisang Goreng</h3>
+                <p>Rp 10.000</p>
+                <button onclick="pesan('Pisang Goreng')">Pesan</button>
+            </div>
+
+            <!-- Minuman -->
+            <div class="menu-item">
+                <h3>Kopi Hitam</h3>
+                <p>Rp 8.000</p>
+                <button onclick="pesan('Kopi Hitam')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Cappuccino</h3>
+                <p>Rp 15.000</p>
+                <button onclick="pesan('Cappuccino')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Es Teh Manis</h3>
+                <p>Rp 7.000</p>
+                <button onclick="pesan('Es Teh Manis')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Teh Tarik</h3>
+                <p>Rp 12.000</p>
+                <button onclick="pesan('Teh Tarik')">Pesan</button>
+            </div>
+            <div class="menu-item">
+                <h3>Jus Alpukat</h3>
+                <p>Rp 18.000</p>
+                <button onclick="pesan('Jus Alpukat')">Pesan</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="tentang-section">
+        <h2>Tentang Kami</h2>
+        <p>
+            Warkop Modern adalah tempat nongkrong favorit anak muda hingga orang tua. Kami menyajikan kopi, teh, makanan ringan, hingga makanan berat dengan harga bersahabat.
+        </p>
+    </section>
+
+    <section id="testimoni" class="testimoni-section">
+        <h2>Testimoni Pelanggan</h2>
+        <div class="testimoni-grid">
+            <div class="testimoni-item">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Pelanggan 1" class="testimoni-img">
+                <p>"Kopinya mantap, suasana cozy banget!"</p>
+                <span>- Andi, Mahasiswa</span>
+            </div>
+            <div class="testimoni-item">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Pelanggan 2" class="testimoni-img">
+                <p>"Menu makanannya variatif dan murah!"</p>
+                <span>- Sari, Freelancer</span>
+            </div>
+            <div class="testimoni-item">
+                <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Pelanggan 3" class="testimoni-img">
+                <p>"Tempat favorit buat nongkrong bareng teman."</p>
+                <span>- Budi, Karyawan</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="kontak-section">
+        <h2>Kontak</h2>
+        <p>Alamat: Jl. Kenangan No. 45, Kota Kopi</p>
+        <p>Telp: 0812-3456-7890</p>
+    </section>
+
+    <footer>
+        <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="social-icon"></a>
+            <a href="https://facebook.com" target="_blank" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" class="social-icon"></a>
+            <a href="https://twitter.com" target="_blank" title="Twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" class="social-icon"></a>
+        </div>
+        <p>&copy; 2025 Warkop Modern. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
